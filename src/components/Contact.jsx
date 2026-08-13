@@ -239,7 +239,7 @@ export const Contact = ({ data }) => {
                   <textarea
                     required
                     rows={4}
-                    placeholder="Hi Alex, I would like to talk about a project opportunity..."
+                    placeholder="Hi Sandeep Raina, I would like to talk about a project opportunity..."
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                     style={{
